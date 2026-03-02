@@ -1,5 +1,5 @@
 {
-  "name": "predikta-server",
+  "name": "unicorn-server",
   "version": "1.0.0",
   "description": "Prediction market backend",
   "main": "index.js",
